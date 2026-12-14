@@ -1,0 +1,6 @@
+101,SINGLE,$150.0,True,None,None
+102,SUITE,$250.0,True,None,None
+103,DOUBLE,$200.0,False,sara,2
+104,SINGLE,$150.0,False,ali,4
+105,DOUBLE,$200.0,True,None,None
+106,SINGLE,$150.0,False,omar,3
